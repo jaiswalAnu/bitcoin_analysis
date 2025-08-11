@@ -1,0 +1,6 @@
+# Ignore Windows system files
+AppData/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
